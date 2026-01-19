@@ -6,7 +6,7 @@
 }
 
 body {
-  background-image: url("/assets/mapa.jpg");
+  background-image: url("./assets/mapa.jpg");
   /* IMAGEM DO FUNDO */
   background-size: cover;
   /* TAMANHO DO FUNDO */
